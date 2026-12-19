@@ -1,0 +1,30 @@
+/*
+ * config.h.in - Build configuration template
+ *
+ * CMake generates config.h from this file from secrets.cmake and the -D options
+ * given on the cmake command line. The generated file contains credentials: do not commit it.
+ *
+ * Written in 2026 by Johan Kanflo
+ *
+ * To the extent possible under law, the author(s) have dedicated all copyright
+ * and related and neighboring rights to this software to the public domain
+ * worldwide. This software is distributed without any warranty.
+ *
+ * You should have received a copy of the CC0 Public Domain Dedication along
+ * with this software. If not, see
+ * <http://creativecommons.org/publicdomain/zero/1.0/>.
+ *
+ * SPDX-License-Identifier: CC0-1.0
+ */
+
+#pragma once
+
+#define WIFI_SSID          "@WIFI_SSID@"
+#define WIFI_PASSWORD      "@WIFI_PASSWORD@"
+#define HASS_HOST          "@HASS_HOST@"
+#define HASS_PORT          @HASS_PORT@
+#define HASS_TOKEN         "@HASS_TOKEN@"
+#define HASS_ENTITY        "@HASS_ENTITY@"
+#define HASS_ENTITY2       "@HASS_ENTITY2@"
+#define HASS_POLL_INTERVAL @HASS_POLL_INTERVAL@
+#define SCROLL_BRIGHTNESS  @SCROLL_BRIGHTNESS@
